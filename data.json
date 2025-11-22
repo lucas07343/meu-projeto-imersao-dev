@@ -1,0 +1,375 @@
+[
+  {
+    "nome": "doom",
+    "data_criacao": "1993",
+    "descricao": "Doom é uma série de jogos eletrônicos de tiro em primeira pessoa criada por John Carmack, John Romero, Adrian Carmack, Kevin Cloud e Tom Hall, iniciada em 1993, sendo desenvolvida pela id Software e publicada por várias empresas ao longo dos anos.",
+    "link": "https://store.steampowered.com/app/2280/DOOM__DOOM_II",
+    "tags": [
+      "Tiro em Primeira Pessoa",
+      "Ação",
+      "Sci-fi",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "god of war",
+    "data_criacao": "2018",
+    "descricao": "God of War é um jogo eletrônico de ação-aventura desenvolvido pela Santa Monica Studio e publicado pela Sony Interactive Entertainment. Foi lançado em 20 de abril de 2018 para PlayStation 4 e em 14 de janeiro de 2022 para Microsoft Windows.",
+    "link": "https://store.steampowered.com/app/1593500/God_of_War",
+    "tags": [
+      "Ação-Aventura",
+      "Hack and Slash",
+      "Mitologia",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "the witcher 3: wild hunt",
+    "data_criacao": "2015",
+    "descricao": "The Witcher 3: Wild Hunt é um jogo eletrônico de RPG de ação em mundo aberto desenvolvido pela CD Projekt RED e lançado em 2015. Nele, você joga como Geralt de Rívia, um caçador de monstros profissional em busca de sua filha adotiva.",
+    "link": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/",
+    "tags": [
+      "RPG de Ação",
+      "Mundo Aberto",
+      "Fantasia",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "grand theft auto v",
+    "data_criacao": "2013",
+    "descricao": "Grand Theft Auto V é um jogo de ação-aventura desenvolvido pela Rockstar North e publicado pela Rockstar Games. O jogo se passa no estado ficcional de San Andreas, com a história para um jogador seguindo três protagonistas e seus esforços para realizar assaltos sob a pressão de uma agência governamental.",
+    "link": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V/",
+    "tags": [
+      "Ação-Aventura",
+      "Mundo Aberto",
+      "Moderno",
+      "Multiplayer"
+    ]
+  },
+  {
+    "nome": "minecraft",
+    "data_criacao": "2011",
+    "descricao": "Minecraft é um jogo eletrônico sandbox de sobrevivência criado pelo desenvolvedor sueco Markus 'Notch' Persson e posteriormente desenvolvido e publicado pela Mojang Studios. O jogo permite que os jogadores construam com uma variedade de blocos diferentes em um mundo 3D gerado processualmente.",
+    "link": "https://www.minecraft.net/pt-pt",
+    "tags": [
+      "Sandbox",
+      "Sobrevivência",
+      "Mundo Aberto",
+      "Criativo"
+    ]
+  },
+  {
+    "nome": "red dead redemption 2",
+    "data_criacao": "2018",
+    "descricao": "Red Dead Redemption 2 é um jogo de ação-aventura com tema de faroeste desenvolvido e publicado pela Rockstar Games. A história se passa em 1899 e segue as façanhas do fora da lei Arthur Morgan, um membro da gangue Van der Linde.",
+    "link": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+    "tags": [
+      "Ação-Aventura",
+      "Mundo Aberto",
+      "Faroeste",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "The Legend of Zelda: Ocarina of Time",
+    "descricao": "Considerado um dos jogos mais influentes da história, estabeleceu o padrão para jogos de aventura 3D.",
+    "data_criacao": "1998",
+    "link": "https://www.nintendo.com/games/detail/the-legend-of-zelda-ocarina-of-time-3d-3ds",
+    "tags": [
+      "Aventura",
+      "Ação",
+      "Clássico",
+      "Fantasia",
+      "RPG"
+    ]
+  },
+  {
+    "nome": "Elden Ring",
+    "descricao": "Um RPG de ação de mundo aberto vasto e desafiador, conhecido por sua exploração profunda e dificuldade de combate.",
+    "data_criacao": "2022",
+    "link": "https://store.steampowered.com/app/1245620/Elden_Ring/",
+    "tags": [
+      "RPG de Ação",
+      "Mundo Aberto",
+      "Fantasia Sombria",
+      "Desafiador"
+    ]
+  },
+  {
+    "nome": "Portal 2",
+    "descricao": "Jogo de quebra-cabeça em primeira pessoa que utiliza portais para resolver enigmas de física complexos, famoso por seu humor e narrativa.",
+    "data_criacao": "2011",
+    "link": "https://store.steampowered.com/app/620/Portal_2/",
+    "tags": [
+      "Quebra Cabeça",
+      "Plataforma",
+      "Sci-fi",
+      "Cooperativo"
+    ]
+  },
+  {
+    "nome": "Street Fighter II",
+    "descricao": "O marco zero dos jogos de luta modernos, que popularizou o gênero e introduziu a mecânica de combos.",
+    "data_criacao": "1991",
+    "link": "https://store.steampowered.com/app/540290/Street_Fighter_30th_Anniversary_Collection/",
+    "tags": [
+      "Luta",
+      "Arcade",
+      "Clássico",
+      "Competitivo"
+    ]
+  },
+  {
+    "nome": "Hollow Knight",
+    "descricao": "Um aclamado Metroidvania indie ambientado em um vasto mundo subterrâneo de insetos e heróis caídos.",
+    "data_criacao": "2017",
+    "link": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "tags": [
+      "Metroidvania",
+      "Plataforma",
+      "Indie",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Super Mario 64",
+    "descricao": "Definiu o padrão para jogos de plataforma 3D, introduzindo a câmera controlável e a liberdade de movimento em ambientes tridimensionais.",
+    "data_criacao": "1996",
+    "link": "https://www.nintendo.com/pt-br/store/products/super-mario-64-switch/",
+    "tags": [
+      "Plataforma",
+      "Aventura",
+      "Clássico",
+      "3D"
+    ]
+  },
+  {
+    "nome": "Disco Elysium",
+    "descricao": "Um RPG inovador focado em narrativa e escolhas, onde o jogador interpreta um detetive amnésico em uma cidade decadente.",
+    "data_criacao": "2019",
+    "link": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
+    "tags": [
+      "RPG",
+      "Narrativo",
+      "Detetive",
+      "Indie"
+    ]
+  },
+  {
+    "nome": "Diablo II",
+    "descricao": "Um RPG de Ação isométrico que popularizou o modelo de 'loot' e definiu o gênero Hack and Slash por décadas.",
+    "data_criacao": "2000",
+    "link": "https://eu.shop.battle.net/pt-br/product/diablo-2-resurrected",
+    "tags": [
+      "RPG de Ação",
+      "Hack and Slash",
+      "Fantasia",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "Tetris",
+    "descricao": "Um dos jogos mais vendidos e influentes de todos os tempos, envolvendo o encaixe de blocos que caem.",
+    "data_criacao": "1984",
+    "link": "https://store.steampowered.com/app/971650/Tetris_Effect_Connected/",
+    "tags": [
+      "Quebra Cabeça",
+      "Clássico",
+      "Arcade",
+      "Casual"
+    ]
+  },
+  {
+    "nome": "Celeste",
+    "descricao": "Um desafiador jogo de plataforma 2D com controles precisos e uma história emocional sobre ansiedade e autoaceitação.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/504230/Celeste/",
+    "tags": [
+      "Plataforma",
+      "Indie",
+      "Desafiador",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "Half-Life 2",
+    "descricao": "Um revolucionário jogo de tiro em primeira pessoa conhecido por sua física avançada, narrativa imersiva e o uso da Gravity Gun.",
+    "data_criacao": "2004",
+    "link": "https://store.steampowered.com/app/220/HalfLife_2/",
+    "tags": [
+      "Tiro em Primeira Pessoa",
+      "Sci-fi",
+      "Narrativo",
+      "Física"
+    ]
+  },
+  {
+    "nome": "BioShock",
+    "descricao": "Um FPS com elementos de RPG, ambientado na cidade distópica subaquática de Rapture, explorando temas filosóficos e morais.",
+    "data_criacao": "2007",
+    "link": "https://store.steampowered.com/app/409710/BioShock_Remastered/",
+    "tags": [
+      "Tiro em Primeira Pessoa",
+      "Distopia",
+      "Narrativo",
+      "Survival Horror"
+    ]
+  },
+  {
+    "nome": "Civilization VI",
+    "descricao": "Jogo de estratégia 4X onde o jogador constrói um império para resistir ao teste do tempo, desde a Idade da Pedra até a Era Espacial.",
+    "data_criacao": "2016",
+    "link": "https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/",
+    "tags": [
+      "Estratégia",
+      "4X",
+      "Turnos",
+      "Gerenciamento"
+    ]
+  },
+  {
+    "nome": "Stardew Valley",
+    "descricao": "Um RPG de simulação de fazenda onde o jogador herda um terreno e busca restaurar a vida rural, interagindo com a comunidade.",
+    "data_criacao": "2016",
+    "link": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+    "tags": [
+      "Simulação",
+      "RPG",
+      "Gerenciamento",
+      "Indie"
+    ]
+  },
+  {
+    "nome": "Pac-Man",
+    "descricao": "Um clássico arcade de labirinto onde o jogador deve comer todos os pontos enquanto desvia de quatro fantasmas coloridos.",
+    "data_criacao": "1980",
+    "link": "https://store.steampowered.com/app/382890/PACMAN_256/",
+    "tags": [
+      "Arcade",
+      "Clássico",
+      "Labirinto",
+      "Pontuação"
+    ]
+  },
+  {
+    "nome": "Dark Souls",
+    "descricao": "Famoso por sua dificuldade punitiva e design de mundo interligado, estabelecendo o gênero 'Souls-like'.",
+    "data_criacao": "2011",
+    "link": "https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/",
+    "tags": [
+      "RPG de Ação",
+      "Fantasia Sombria",
+      "Desafiador",
+      "Terceira Pessoa"
+    ]
+  },
+  {
+    "nome": "Final Fantasy VII",
+    "descricao": "Um JRPG icônico que popularizou o gênero globalmente, contando a épica história de Cloud Strife contra a corporação Shinra.",
+    "data_criacao": "1997",
+    "link": "https://store.steampowered.com/app/39140/FINAL_FANTASY_VII/",
+    "tags": [
+      "JRPG",
+      "Fantasia",
+      "Turnos",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "Overwatch 2",
+    "descricao": "Um jogo de tiro em equipe e heróis, baseado em objetivos e focado em combinações de habilidades e papéis específicos.",
+    "data_criacao": "2022",
+    "link": "https://us.shop.battle.net/en-us/product/overwatch-2",
+    "tags": [
+      "Tiro em Equipe",
+      "Heróis",
+      "Multiplayer",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "StarCraft II",
+    "descricao": "Um dos jogos de estratégia em tempo real mais importantes da história, amplamente jogado no cenário de e-sports.",
+    "data_criacao": "2010",
+    "link": "https://us.shop.battle.net/en-us/product/starcraft-ii",
+    "tags": [
+      "Estratégia em Tempo Real",
+      "Sci-fi",
+      "E-sports",
+      "Competitivo"
+    ]
+  },
+  {
+    "nome": "Mass Effect 2",
+    "descricao": "RPG de ação focado em narrativa e escolhas morais, onde o Comandante Shepard recruta uma equipe para uma missão suicida.",
+    "data_criacao": "2010",
+    "link": "https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/",
+    "tags": [
+      "RPG",
+      "Sci-fi",
+      "Terceira Pessoa",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "Apex Legends",
+    "descricao": "Um Battle Royale gratuito e frenético, conhecido por seu sistema de comunicação contextual ('ping') e classes de 'Lendas'.",
+    "data_criacao": "2019",
+    "link": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+    "tags": [
+      "Battle Royale",
+      "Tiro em Primeira Pessoa",
+      "Multiplayer",
+      "Competitivo"
+    ]
+  },
+  {
+    "nome": "Pokémon Red/Blue",
+    "descricao": "Os jogos originais que deram início ao fenômeno Pokémon, focados em capturar, treinar e batalhar criaturas.",
+    "data_criacao": "1996",
+    "link": "https://www.nintendo.com/pt-br/store/products/pokemon-red-and-blue/",
+    "tags": [
+      "RPG",
+      "Colecionar",
+      "Aventura",
+      "Clássico"
+    ]
+  },
+  {
+    "nome": "Resident Evil 4 (Remake)",
+    "descricao": "Um remake moderno e aclamado do clássico survival horror, focado em ação tensa e gerenciamento de recursos.",
+    "data_criacao": "2023",
+    "link": "https://store.steampowered.com/app/2050650/Resident_Evil_4/",
+    "tags": [
+      "Survival Horror",
+      "Ação",
+      "Terror",
+      "Terceira Pessoa"
+    ]
+  },
+  {
+    "nome": "Hades",
+    "descricao": "Um roguelike de ação rápido e estilizado, onde o jogador tenta escapar do Submundo grego, com forte ênfase na narrativa e interações com os deuses.",
+    "data_criacao": "2020",
+    "link": "https://store.steampowered.com/app/1145360/Hades/",
+    "tags": [
+      "Roguelike",
+      "Ação",
+      "Indie",
+      "Narrativo"
+    ]
+  },
+  {
+    "nome": "World of Warcraft",
+    "descricao": "O MMORPG mais popular da história, conhecido por seu vasto mundo de fantasia, lore rica e jogabilidade persistente.",
+    "data_criacao": "2004",
+    "link": "https://us.shop.battle.net/en-us/product/world-of-warcraft-subscription",
+    "tags": [
+      "MMORPG",
+      "Fantasia",
+      "Mundo Persistente",
+      "Aventura"
+    ]
+  }
+]
